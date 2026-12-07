@@ -1,5 +1,7 @@
 # Doors Fanmade (BETA)
 
+![Doors Fanmade uygulama simgesi](assets/doors-fanmade-icon.png)
+
 Hayran yapımı, Android WebView uygulama kabuğunda çalışan DOORS esintili web oyunu. Resmî Roblox/DOORS ürünü değildir ve Roblox Corporation ya da DOORS geliştiricileriyle bağlantılı değildir.
 
 ## APK indir
